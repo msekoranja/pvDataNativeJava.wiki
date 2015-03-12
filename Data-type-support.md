@@ -23,3 +23,4 @@ Notes/Miscellaneous:
 - generics are supported and get serialised as a non-generic class (i.e. not into unions)
     - due to type erasure, a programmer needs to provide a class instance into what data will be deserialised where
       generic type(s) needs to be instantiated (i.e. not `null`)
+    - see [test code](https://github.com/msekoranja/pvDataNativeJava/blob/master/src/test/java/org/epics/pvdata/test/PVDataTest.java), method #testGenerics
