@@ -19,7 +19,7 @@ Not (yet) supported (w.r.t. pvData support)
 
 Notes/Miscellaneous:
 - by pvData design (C++ limitations): `null` is not supported, use "empty unions" if `null` behaviour is needed
-- inheritance not yet supported
-- generics are supported and gets translated into non-generic class (i.e. not into unions)
+- inheritance not yet implemented
+- generics are supported and get serialised as a non-generic class (i.e. not into unions)
     - due to type erasure, a programmer needs to provide a class instance into what data will be deserialised where
       generic type(s) needs to be instantiated (i.e. not `null`)
